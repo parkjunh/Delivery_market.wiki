@@ -3,5 +3,5 @@
 <br/>
 
 ## 카테고리 리스트
-<p align="center"><img src="https://user-images.githubusercontent.com/94505653/163179404-6993fb2e-f50a-434a-b90b-001646fd45db.png" width="80%" height="50%"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/94505653/163179570-78ef2427-b71b-45a8-b15d-2e9676a131a5.png" width="80%" height="50%"></p>
 <br/>
