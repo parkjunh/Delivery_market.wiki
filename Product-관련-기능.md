@@ -4,3 +4,7 @@
 
 ## 상품 리스트
 <p align="center"><img src="https://user-images.githubusercontent.com/94505653/163176439-e5cf6f2a-839c-4419-9c05-2c4bc048ace0.png" width="80%" height="50%"></p>
+<br/>
+
+## 상품 수정
+<p align="center"><img src="https://user-images.githubusercontent.com/94505653/163176439-e5cf6f2a-839c-4419-9c05-2c4bc048ace0.png" width="80%" height="50%"></p>
