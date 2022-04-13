@@ -7,4 +7,4 @@
 <br/>
 
 ## 상품 수정
-<p align="center"><"https://user-images.githubusercontent.com/94505653/163178661-8f3a7dc5-949c-40c6-90b0-8f2cc5b53331.png" width="80%" height="50%"></p>
+<p align="center"><"img src="https://user-images.githubusercontent.com/94505653/163178661-8f3a7dc5-949c-40c6-90b0-8f2cc5b53331.png" width="80%" height="50%"></p>
