@@ -3,5 +3,5 @@
 <br/>
 
 ## Main
-<p align="center"><img src="https://user-images.githubusercontent.com/94505653/163364070-1ec63b3b-4c72-4fde-946f-a9b6e6ad2bfd.png" width="80%" height="50%"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/94505653/163377429-30f1495f-d381-4f1b-9a65-559fab5a43e2.png" width="80%" height="50%"></p>
 <br/>
