@@ -6,5 +6,5 @@
 <br/>
 
 ## 주문목록
-<p align="center"><img src="https://user-images.githubusercontent.com/94505653/163179404-6993fb2e-f50a-434a-b90b-001646fd45db.png" width="80%" height="50%"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/94505653/163370835-28b63043-46f7-4434-9e18-0d662fb1a99b.png" width="80%" height="50%"></p>
 <br/>
